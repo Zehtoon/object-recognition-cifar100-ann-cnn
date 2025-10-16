@@ -81,7 +81,4 @@ The experiment demonstrates how **CNNs outperform ANNs** in tasks involving comp
 ---
 
 ## 📈 Visuals
-Include plots such as:
-- Accuracy vs. Loss curves for ANN and CNN  
-- Confusion Matrices  
-- Sample “Actual vs Predicted” image visualizations
+
